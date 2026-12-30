@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 395" role="img" aria-label="Schematische Ansicht eines digitalen Flussmessers">
+<defs>
+<linearGradient id="top" x2="0.8" y2="0.5"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#b6c4ce"/></linearGradient>
+<linearGradient id="face" x2="0.1" y2="1"><stop stop-color="white"/><stop offset=".5" stop-color="#eaf0f3"/><stop offset="1" stop-color="#c5cfd7"/></linearGradient>
+<linearGradient id="side" x1="0" x2="1" y2="0.6"><stop stop-color="#b5c3cc"/><stop offset="1" stop-color="#677d90"/></linearGradient>
+<linearGradient id="ring" x2=".6" y2=".9"><stop stop-color="white"/><stop offset=".52" stop-color="#9aabb8"/><stop offset=".56" stop-color="#566775"/><stop offset="1" stop-color="#ddd"/></linearGradient>
+<linearGradient id="rim" x2=".1" y2="1"><stop stop-color="#1b5498"/><stop offset="1" stop-color="#052854"/></linearGradient>
+<filter id="s" x="-35%" y="-100%" width="180%" height="300%"><feGaussianBlur stdDeviation="13"/></filter>
+<g id="knob"><circle r="23" fill="#334356"/><circle r="21" fill="url(#ring)"/><circle r="17" fill="#24394d"/><circle r="15" fill="url(#ring)"/><circle r="5" fill="#283443"/><circle r="2" fill="#ffc57e"/></g>
+<g id="key"><rect width="34" height="19" rx="4" fill="#041e41"/><rect width="34" height="17" rx="4" fill="#316196"/><path d="M4 1h26" stroke="#688ebb"/></g>
+<g id="bolt"><circle r="5" fill="url(#ring)"/><path d="M-2 0h4M0 -2v4" stroke="#37516c"/></g>
+<path id="vent" d="M0 0v48" stroke="#536879" stroke-width="3"/>
+<pattern id="grid" width="10" height="4" patternUnits="userSpaceOnUse"><rect width="6" height="2" fill="#8095a6"/></pattern>
+</defs>
+<path d="M55 331L562 367 727 296 234 260Z" fill="#15354b" opacity=".36" filter="url(#s)"/>
+<path d="M92 288v38l49 3 26-15v-25M476 311v38l51 3 26-15v-25M638 259v38l32-9v-29" fill="#223246"/>
+<path d="M46 111L225 45Q229 43 244 44L695 66 532 138Z" fill="url(#top)" stroke="#b3bfca"/>
+<path d="M533 138L695 66Q704 66 704 76V262Q704 269 697 272L535 339Z" fill="url(#side)"/>
+<g transform="translate(561 190) skewY(-23)"><use href="#vent" x="0"/><use href="#vent" x="7"/><use href="#vent" x="14"/><use href="#vent" x="21"/><use href="#vent" x="28"/><use href="#vent" x="35"/><use href="#vent" x="42"/><use href="#vent" x="49"/><use href="#vent" x="56"/><use href="#vent" x="63"/><use href="#vent" x="70"/><use href="#vent" x="77"/><use href="#vent" x="84"/><use href="#vent" x="91"/><use href="#vent" x="98"/><use href="#vent" x="105"/><use href="#vent" x="112"/><use href="#vent" x="119"/></g>
+<path d="M544 140l153-67M548 317l148-63" stroke="#e8eef5" stroke-opacity=".6"/>
+<g transform="matrix(1 .053 0 1 36 109)">
+<rect width="510" height="208" rx="13" fill="url(#rim)"/>
+<rect x="7" y="6" width="496" height="195" rx="9" fill="url(#face)"/>
+<rect x="13" y="12" width="484" height="182" rx="6" fill="none" stroke="#9eafbf"/>
+<use href="#bolt" x="23" y="23"/><use href="#bolt" x="486" y="23"/><use href="#bolt" x="23" y="183"/><use href="#bolt" x="486" y="183"/>
+<g font-family="Arial,sans-serif" fill="#123359"><text x="42" y="38" font-size="21" font-family="serif" font-weight="bold">ECKEL</text><text x="333" y="36" font-size="12" letter-spacing="1">DIGITAL FLUXMETER</text>
+<rect x="40" y="52" width="226" height="80" rx="5" fill="#6a7c8b"/><rect x="42" y="54" width="222" height="75" rx="4" fill="#101f31"/>
+<path d="M44 56h213L44 79z" fill="#ffffff" opacity=".08"/>
+<text x="61" y="109" fill="#ff7436" font-family="monospace" font-size="49" letter-spacing="4">0.000</text><text x="217" y="106" fill="white" font-size="16">µVs</text>
+<g font-size="9" text-anchor="middle" letter-spacing="1"><use href="#key" x="41" y="144"/><text x="58" y="177">RESET</text><use href="#key" x="104" y="144"/><text x="121" y="177">HOLD</text><use href="#key" x="167" y="144"/><text x="184" y="177">MODE</text><use href="#key" x="230" y="144"/><text x="247" y="177">SET</text></g>
+<g font-size="9" text-anchor="middle"><text x="318" y="62">RANGE</text><text x="377" y="62">ZERO</text><text x="443" y="62">INPUT</text></g>
+<circle cx="318" cy="94" r="20" fill="#142842"/><circle cx="318" cy="94" r="17" fill="#345475"/><path d="M317 78l1 11" stroke="white" stroke-width="3"/>
+<circle cx="377" cy="94" r="14" fill="#16386e"/><circle cx="377" cy="92" r="12" fill="#f87921"/>
+<use href="#knob" x="443" y="94"/>
+<rect x="293" y="141" width="171" height="31" rx="2" fill="#184984"/><text x="304" y="162" font-weight="bold" font-size="15" fill="white" letter-spacing="2">DFM</text><text x="405" y="161" font-size="10" fill="white">SERIES</text>
+</g></g></svg>
