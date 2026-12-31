@@ -1,0 +1,151 @@
+/* V2 — the private WordPress pages, no remote assets. */
+:root{--ink:#112b45;--blue:#073a90;--orange:#ff911e;--line:#cbd9e6;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:17px/1.58 Arial,sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,p,figure,body .wp-block-image{margin:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font:normal clamp(1.7rem,3.3vw,2.38rem)/1.13 var(--serif);text-wrap:balance;letter-spacing:-.025em}
+h1{font-size:clamp(2rem,4.35vw,3.45rem)}
+p{text-wrap:pretty}
+a,button{color:inherit;text-underline-offset:.2em}
+button{border:0;background:transparent;cursor:pointer;font:inherit;padding:0}
+:focus-visible{outline:3px solid #0355be;outline-offset:3px}
+a:hover,button:hover{text-decoration:underline;text-decoration-thickness:2px}
+:target{scroll-margin:20px}
+.wrap{width:min(918px,89%);margin-inline:auto}
+.row{display:flex;align-items:center;justify-content:space-between}
+.skip{position:absolute;left:1em;top:-150px;background:white;padding:.5em;z-index:5}
+.skip:focus{top:0}
+.utility{background:#f2f6fa;font:12px/1.3 Arial,sans-serif;color:#314c68}
+.utility button{min-height:34px;font-weight:bold}
+.mast{display:flex;align-items:center;padding:23px 0}
+.brand{color:var(--blue);display:flex;align-items:center;gap:8px;font:52px/.95 var(--serif);letter-spacing:-.035em;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand small{display:block;font:17px/1.3 var(--serif);letter-spacing:0}
+.brand em{font-style:normal}
+nav,footer,.banner{background:var(--orange);color:#112644}
+nav .row{justify-content:center;gap:clamp(16px,3.5vw,47px);font-size:14px;letter-spacing:.045em;font-weight:600;text-transform:uppercase}
+nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:45px}
+nav [aria-current]{box-shadow:inset 0 -3px var(--ink)}
+.langs{white-space:nowrap;word-spacing:5px}
+.langs b{text-decoration:underline;text-underline-offset:4px}
+aside{position:fixed;right:0;top:270px;z-index:2;display:grid;gap:2px}
+aside>*{background:#075ca5;color:white;display:grid;place-items:center;width:45px;height:45px}
+aside>*:hover{background:var(--blue)}
+aside svg{width:24px;stroke:currentColor;fill:none;stroke-width:1.55}
+.hero{text-align:center;padding-top:49px}
+.hero h1{max-width:760px;margin:auto;color:#142d4b}
+.world{position:relative;margin:25px auto 13px;width:min(100%,880px);display:grid;place-items:center}
+.world img{width:100%}
+.claim{position:absolute;top:52%;transform:translateY(-50%);background:var(--orange);padding:19px 36px;color:#10243e;max-width:470px;font:clamp(1.45rem,3vw,2.22rem)/1.08 var(--serif);letter-spacing:-.02em}
+.claim p{text-wrap:balance}
+.slot-intro{max-width:710px;margin:auto;font:clamp(1.19rem,2vw,1.43rem)/1.43 var(--serif)}
+.catalogue,.details{max-width:880px}
+.catalogue .slot-lineup{margin:30px auto 38px;max-width:620px}
+.slot-lineup img{width:100%}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.pair :is(h2,h3){font-size:clamp(1.38rem,2.45vw,1.8rem);padding:10px 17px;background:var(--orange);color:#122b46}
+.pair figure{background:#f5f7fa}
+.pair figure img{width:100%;aspect-ratio:1.6;object-fit:cover}
+.catalogue .pair img{aspect-ratio:2.1}
+.pair .slot-system img{object-fit:contain;background:#f1f0ef}
+.pair .slot-insert img{object-fit:contain;background:#f0f0ef}
+.pair p{margin-top:16px}
+.focus,.how{display:grid;align-items:center;grid-template-columns:40% 1fr;gap:6%}
+.focus{border-top:1px solid var(--line);margin:38px auto 50px;padding-top:32px}
+.focus p{margin:10px 0 16px}
+.primary,.details .wp-block-file a.wp-block-file__button{display:inline-block;background:var(--blue);padding:12px 21px;color:white;font:600 16px/1.35 Arial,sans-serif;text-decoration:none;border-radius:0}
+.primary:hover,.details .wp-block-file a.wp-block-file__button:hover{background:#00235d;text-decoration:underline}
+.banner{margin:36px 0 42px;padding:36px 0 29px}
+.label{font-weight:bold;font-size:16px;letter-spacing:.12em}
+.banner h1{margin-top:5px;font-size:clamp(2.15rem,5vw,4rem)}
+.slot-lead{font:clamp(1.3rem,2.8vw,1.65rem)/1.28 var(--serif);max-width:740px;margin-top:12px}
+.actions{display:flex;gap:26px;margin-top:18px;font-size:16px;font-weight:bold}
+.actions a{padding:9px 0}
+.details h2{text-align:center;margin:0 auto 29px}
+.how img{width:100%}
+#modelle,#download{border-top:1px solid var(--line);padding-top:38px;margin-top:42px}
+.details .wp-block-table{margin:32px 0 0}
+.details .wp-block-table table{border-collapse:collapse;width:100%;table-layout:fixed}
+.details .wp-block-table :is(th,td){text-align:left;border:none;border-bottom:1px solid var(--line);padding:14px 12px;vertical-align:top}
+.details .wp-block-table thead{background:#123861;color:white;border:0}
+.details tbody td:first-child{font-weight:bold}
+.details tbody tr:nth-child(even){background:#f1f6fc}
+.slot-source{font:14px/1.5 Arial,sans-serif;margin:12px 0;color:#465a6f}
+#download{margin-bottom:50px}
+.details .wp-block-file{display:flex;align-items:center;justify-content:space-between;background:#eff5fa;padding:18px 24px;font:17px/1.4 Arial,sans-serif}
+footer{padding:32px 0 20px;font-size:16px}
+footer strong{font:2rem/1 var(--serif)}
+footer .row{align-items:flex-start}
+.disclaimer{border-top:1px solid #a85808;margin-top:24px;padding-top:15px;font-size:13px}
+@media(max-width:950px){
+ aside{display:none}
+ .brand em{display:none}
+ .pair{gap:20px}
+ .claim{max-width:55%}
+ nav .row{font-size:13px;gap:2.6vw}
+}
+@media(max-width:720px){
+ .wrap{width:91%}
+ .mast{padding:15px 0}
+ .brand{font-size:39px}
+ .brand svg{width:49px;height:49px}
+ .brand small{font-size:15px}
+ .utility{font-size:11px}
+ .utility .row{min-height:39px}
+ nav .row{justify-content:space-between;gap:8px;font-size:13px;text-transform:none;letter-spacing:0;flex-wrap:wrap}
+ .langs{position:absolute;top:58px;right:5%;word-spacing:2px}
+ .hero{padding-top:32px}
+ .world{margin:20px auto}
+ .claim{font-size:clamp(1rem,4.3vw,1.5rem);padding:10px 9px;max-width:61%}
+ .pair,.focus,.how{grid-template-columns:minmax(0,1fr);gap:24px}
+ .how img,.focus img{max-width:min(100%,330px);margin:auto}
+ .pair p{margin-top:10px}
+ .focus{gap:16px;text-align:center}
+ .banner{margin:20px 0 30px;padding:24px 0 17px}
+ .actions{gap:16px;font-size:14px;flex-wrap:wrap}
+ .details .wp-block-table :is(th,td){padding:12px 5px;font-size:14px;hyphens:auto}
+ .details .wp-block-file{align-items:flex-start;flex-direction:column;gap:14px;padding:16px}
+ .details .wp-block-file a.wp-block-file__button{margin:0}
+ footer .row{display:grid;grid-template-columns:1fr auto;gap:20px 8px;font-size:15px}
+}
+@media(max-width:480px){
+ nav .range{display:none}
+ .utility button span{display:none}
+ nav .row{font-size:clamp(11px,3.5vw,14px)}
+ .brand small{font-size:13px}
+ .hero h1{font-size:clamp(1.7rem,8vw,2rem)}
+ .details .wp-block-table :is(th,td){font-size:clamp(13px,3.8vw,14px)}
+ .slot-intro{font-size:18px}
+}
+@media print{
+ .utility,nav,aside,.actions,.primary,#download,footer a[href="#inhalt"]{display:none}
+ .banner{margin:0;padding:16px 0}
+ .wrap{width:100%}
+ .pair{grid-template-columns:1fr 1fr}
+ article,table,figure,.how{break-inside:avoid}
+ body{font-size:11pt}
+ .details .wp-block-table thead{color:black}
+}
+
+/* Respect system appearance without changing the print version. */
+@media screen and (prefers-color-scheme: dark) {
+ :root{color-scheme:dark;--ink:#e3edf8;--blue:#a1cfff;--orange:#eba257;--mist:#233b51;--rule:#43586e;--line:#465d74}
+ body,.skip{background:#1b2c3e;color:var(--ink)}
+ :focus-visible{outline-color:#ffc184}
+ .utility{background:#23394f;color:#c4d9ea}
+ .world img{filter:brightness(1.3) saturate(.78)}
+ .primary,.details .wp-block-file a.wp-block-file__button{background:#a1cfff;color:#0f2945}
+ .primary:hover,.details .wp-block-file a.wp-block-file__button:hover{background:#d1e8ff;color:#0c243d}
+ nav :focus-visible{outline-color:#112b45}
+ .hero h1{color:var(--ink)}
+ nav [aria-current]{box-shadow:inset 0 -3px #112b45}
+ .slot-lineup img,.pair img,.how img,.focus img{filter:brightness(.81)}
+ .pair figure,.pair .slot-system img,.pair .slot-insert img{background:#b3c5d5}
+ .details tbody tr:nth-child(even),.details .wp-block-file{background:#243d54}
+ .details .wp-block-table thead{background:#345574}
+ .slot-source{color:#c2d5e8}
+ aside>*:hover{background:#124a82}
+ footer{background:#11263b;color:#dfebf7;border-top:5px solid var(--orange)}
+ .disclaimer{border-color:#446078}
+}

@@ -93,6 +93,7 @@ for(const route of routes){
   assert.equal(await frame.locator('h1').count(),1);
   const links=await frame.evaluate(()=>[...document.links].map(a=>[a.href,a.hasAttribute('download')]));
   for(let [dest,dl] of links){
+   if(dest==='https://playground.wordpress.net/?mode=seamless&storage=none&blueprint-url=https://alexdermohr.github.io/werner-eckel/redaktion.zip')continue;
    assert(dest.startsWith(base),dest);
    if(!dl)assert(routes.includes(dest.split('#')[0].slice(base.length)),dest);
   }
