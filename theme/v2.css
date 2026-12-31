@@ -127,3 +127,25 @@ footer .row{align-items:flex-start}
  body{font-size:11pt}
  .details .wp-block-table thead{color:black}
 }
+
+/* Respect system appearance without changing the print version. */
+@media screen and (prefers-color-scheme: dark) {
+ :root{color-scheme:dark;--ink:#e3edf8;--blue:#a1cfff;--orange:#eba257;--mist:#233b51;--rule:#43586e;--line:#465d74}
+ body,.skip{background:#1b2c3e;color:var(--ink)}
+ :focus-visible{outline-color:#ffc184}
+ .utility{background:#23394f;color:#c4d9ea}
+ .world img{filter:brightness(1.3) saturate(.78)}
+ .primary,.details .wp-block-file a.wp-block-file__button{background:#a1cfff;color:#0f2945}
+ .primary:hover,.details .wp-block-file a.wp-block-file__button:hover{background:#d1e8ff;color:#0c243d}
+ nav :focus-visible{outline-color:#112b45}
+ .hero h1{color:var(--ink)}
+ nav [aria-current]{box-shadow:inset 0 -3px #112b45}
+ .slot-lineup img,.pair img,.how img,.focus img{filter:brightness(.81)}
+ .pair figure,.pair .slot-system img,.pair .slot-insert img{background:#b3c5d5}
+ .details tbody tr:nth-child(even),.details .wp-block-file{background:#243d54}
+ .details .wp-block-table thead{background:#345574}
+ .slot-source{color:#c2d5e8}
+ aside>*:hover{background:#124a82}
+ footer{background:#11263b;color:#dfebf7;border-top:5px solid var(--orange)}
+ .disclaimer{border-color:#446078}
+}
