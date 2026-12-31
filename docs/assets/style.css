@@ -48,3 +48,24 @@ footer .kicker,footer h2{color:white}footer h2{font-size:clamp(30px,3vw,42px);ma
 @media(max-width:980px){.hero{grid-template-columns:50% 50%}.banner h1{font-size:5.7vw}.wrap{width:90%}.spot{grid-template-columns:46% 54%}body{font-size:17px}.kicker{font-size:12px}.world{margin:0;width:100%}.copy{padding:28px}}
 @media(max-width:700px){.mast{padding-block:16px}.brand{font-size:34px;gap:8px}.brand svg{width:40px;height:40px}.brand small{font-size:10px;letter-spacing:.55px}.utility{font-size:11px}.utility button{padding:13px 0}.langs{gap:7px;font-size:13px}nav .row{gap:0;justify-content:space-between}nav a{font-size:14px;padding-block:16px}nav a:last-child{margin:0}.dl{display:none}.hero,.spot,.banner .wrap{grid-template-columns:100%}.hero{padding-block:36px 22px}.world{margin:32px 0 0}.hero h1,.banner h1{font-size:clamp(36px,11vw,57px);max-width:15ch;margin:15px 0 18px}.intro p{margin-bottom:22px}.spot{margin-bottom:40px}.instrument{padding:10px 7% 30px}.copy{padding:26px 20px}.banner .wrap{padding:32px 0 20px}.banner img{width:84%;margin:14px auto 0}.banner a{font-size:14px;margin-right:13px}.details{padding:34px 0 44px}.details .wp-block-image{float:none;width:100%;margin:0 0 28px}.details h2[id]{margin-top:30px;padding-top:27px}.details .wp-block-file{padding:18px}footer .row{display:block}.meta{text-align:left;margin-top:24px}footer{padding-top:32px}.kicker{font-size:11px}}
 @media(max-width:365px){.utility{font-size:10px}nav a{font-size:13px}.banner a{font-size:13px;margin-right:5px}}
+
+/* Respect system appearance without changing the print version. */
+@media screen and (prefers-color-scheme: dark) {
+ :root{color-scheme:dark;--ink:#e3edf8;--blue:#a1cfff;--orange:#eba257;--mist:#233b51;--rule:#43586e;--line:#465d74}
+ body,.skip{background:#1b2c3e;color:var(--ink)}
+ :focus-visible{outline-color:#ffc184}
+ .utility{background:#23394f;color:#c4d9ea}
+ .world img{filter:brightness(2.1) saturate(.74) contrast(.79)}
+ .primary,.details .wp-block-file a.wp-block-file__button{background:#a1cfff;color:#0f2945}
+ .primary:hover,.details .wp-block-file a.wp-block-file__button:hover{background:#d1e8ff;color:#0c243d}
+ nav :focus-visible{outline-color:#112b45}
+ p{color:#c1d5e7}
+ .langs a:hover,h1 i{color:#ffb15c}
+ nav [aria-current]:after{background:#112b45}
+ h1,h2,h3{color:var(--ink)}
+ .instrument{background:linear-gradient(145deg,#304960,#243e56)}
+ .instrument small{color:#c7d9e8}
+ .banner{background:linear-gradient(108deg,#f3b577,#e59a50);color:#112b45;--blue:#112b45}
+ .banner .kicker:before{background:#112b45}
+ footer{background:#112237}
+}
