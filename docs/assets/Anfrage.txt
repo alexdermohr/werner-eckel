@@ -1,0 +1,12 @@
+ECKEL · Designstudie
+Muster für eine Geräteanfrage
+
+Welches Material oder Bauteil soll gemessen werden?
+
+Welche Form und Abmessungen hat die Probe?
+
+Welcher Messbereich ist zu erwarten?
+
+Wo findet die Messung statt?
+
+Diese Datei dient als lokale Notiz. Es wird nichts versendet.

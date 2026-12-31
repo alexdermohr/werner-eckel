@@ -1,0 +1,12 @@
+ECKEL · Design study
+Sample equipment enquiry
+
+Which material or component do you want to measure?
+
+What is the shape and size of the sample?
+
+What measurement range do you expect?
+
+Where will you take the measurement?
+
+This file is for local notes only. Nothing is sent.
