@@ -57,6 +57,16 @@ for(const width of (remote?[390,1440]:[320,390,768,1440])){
  await p.frameLocator('iframe').last().locator('.actions a[href="#modelle"]').click();
  await at('vergleich/dfm/#modelle');
  for(const f of p.frames().slice(1))await f.waitForFunction(()=>document.querySelector('#modelle').getBoundingClientRect().top<innerHeight);
+ await p.click('.sync');
+ assert.equal(await p.getAttribute('.sync','aria-pressed'),'true');
+ await p.locator('.framebar button').first().click();
+ await p.locator('.focusbar button').nth(1).click();
+ const hero=p.frameLocator('iframe').last().locator('#modelle');
+ assert(await hero.isVisible());
+ assert(await hero.evaluate(el=>Math.abs(el.getBoundingClientRect().top)<60));
+ await p.keyboard.press('Escape');
+ await p.click('.sync');
+ assert.equal(await p.getAttribute('.sync','aria-pressed'),'false');
  await walk('.expand','dfm/#modelle');await walk('nav .dl','dfm/#download');
  await file('.wp-block-file__button','DFM-DE.pdf');
  await file('.contact a','Anfrage.txt');
